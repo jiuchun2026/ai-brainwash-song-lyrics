@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI洗脑歌作词"
+  short_description: "AI主题二次元洗脑神曲与深度叙事歌曲的作词全流程"
+  default_prompt: "使用 $ai-brainwash-song-lyrics 帮我写一首AI主题洗脑歌的歌词"
+
+policy:
+  allow_implicit_invocation: true
