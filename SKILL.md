@@ -18,7 +18,7 @@ description: "专精 AI 主题二次元洗脑神曲、通用洗脑歌与深度�
 - 对已有歌词做诊断、打分、润色、续写，或与人类共创改稿
 - 需要针对 Gemini / GPT / GLM 等模型适配作词提示词
 
-**不适用（交给别的技能）**：MV 分镜、静帧素材、抠像合成、剪辑、既有 MV 反推与梗溯源 → 交给 `ai-song-mv-production`；音乐生成执行（即梦）→ 交给 `dreamina-canvas-cli`；纯编曲与混音工程。
+**不适用（交给别的技能）**：MV 分镜、静帧素材、抠像合成、剪辑、既有 MV 反推与梗溯源 → 交给 `ai-song-mv-production`；音乐生成执行（即梦）→ 交给 `dreamina-canvas-cli`；纯编曲与混音工程。**若目标环境未安装这些技能，不影响本技能独立交付**，按 `06` §5 的"降级交接清单"处理即可。
 
 ## 五种入口模式
 
@@ -94,7 +94,7 @@ description: "专精 AI 主题二次元洗脑神曲、通用洗脑歌与深度�
 ### Phase 6 上音工程与交付（轻重两档）
 
 - 读 `references/09`（格式、标签、style prompt、排错）与 `assets/style-prompt-library.md`。
-- **轻量默认交付（日常写歌/快速出稿）**：交付核心四件套——① 纯歌词版（可直接复制进 Suno）、② Style/Exclude Prompt 与 3 句关键演唱提示、③ 五维自评简表与机检结论、④ 1-2 版备选副歌（**严禁把参考曲的标志性短句如"再改一点点"改头换面塞进备选**，必须从本曲锚点生长）。
+- **轻量默认交付（日常写歌/快速出稿）**：交付核心四件套——① 纯歌词版（可直接复制进 Suno）、② Style/Exclude Prompt 与 3 句关键演唱提示、③ 五维自评简表与机检结论、④ 1-2 版备选副歌（**严禁把样本的标志性短句改头换面塞进备选**——各样本的"禁区"栏已标明，见 `06` §2；必须从本曲锚点生长）。
 - **完整生产交付包（用户明确要"完整交付包"或需要 Phase 7 MV 交接）**：按 `assets/deliverable-template.md` 输出完整八项（含段落能量表、事实核查表、迭代记录与导演版标签）。
 - **退出条件**：格式合规、机检 error = 0。
 
@@ -140,7 +140,7 @@ description: "专精 AI 主题二次元洗脑神曲、通用洗脑歌与深度�
 | `references/03-rhyme-meter-singability.md` | 十三辙、押韵六法、说唱多押、音步句长、BPM×字数×时长换算、多音字、声调、开口音、中英混排 |
 | `references/04-chorus-architecture-matrix.md` | 八种副歌架构、选型决策树、混搭规则、前摇、收束句、副歌升级 |
 | `references/05-style-playbooks.md` | 十种曲风剧本（BPM/结构/句长/意象/钩子/禁忌/style 片段）+ 深度兼容表 |
-| `references/06-reference-songs-library.md` | 8 首标杆 + 2 首补充（含实测 BPM/调性/结构）+ 量化共性表 + 2 个反面教材解剖 |
+| `references/06-reference-songs-library.md` | 10 个脱敏样本（A–J，含实测 BPM/调性/结构）+ 量化共性表 + 2 个反面样本解剖 |
 | `references/07-anti-ai-flavor-wordlist.md` | 陈词滥调黑名单、AI 句式病九种、参数说明书规则、口语化表、去 AI 味十二问 |
 | `references/08-model-adaptation-playbook.md` | Gemini/GPT/GLM 适配 + 其他模型简表 + 4 套可复制提示词模板 + 审稿人机制 |
 | `references/09-music-model-engineering.md` | 交付三件套、格式十二条、标签清单、平台规格（Suno/Mureka/MiniMax/即梦）、style prompt 写法、排错表 |
@@ -173,7 +173,7 @@ python3 scripts/lyric_lint.py lyrics.md --json --out report.json
 ## Gotchas
 
 - **不要一上来就吐完整歌词**：跳过访谈、锚点与核查，写出来的必然是"正确废话"。
-- **不要一刀切禁止 AI 自述**：《世界还在写》《豪猫！》都是顶级 AI 自述；该杀的是"没有灵魂的参数说明书"。
+- **不要一刀切禁止 AI 自述**：`06` 的样本 A、样本 C 都是顶级 AI 自述；该杀的是"没有灵魂的参数说明书"。
 - **不要用"诚实"当借口堆免责声明**：角色是 AI 时，自我怀疑可以是情绪，说明文不是。
 - **不要把参考曲当模板抄**：只借锚点类型、情绪曲线与副歌架构编号。
 - **不要把平台限制当永久事实**：数值会变，交付前看实际计数器。
